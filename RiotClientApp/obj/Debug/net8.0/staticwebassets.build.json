@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "htjELpo7x+sC11hMKxdrqXSaDvZE3abatj+OjUCHUvM=",
+  "Source": "RiotClientApp",
+  "BasePath": "_content/RiotClientApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "RiotClientApp/wwwroot",
+      "Source": "RiotClientApp",
+      "ContentRoot": "/workspaces/ACTIVITY-8-02/RiotClientApp/wwwroot/",
+      "BasePath": "_content/RiotClientApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/workspaces/ACTIVITY-8-02/RiotClientApp/wwwroot/css/riot-style.css",
+      "SourceId": "RiotClientApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/workspaces/ACTIVITY-8-02/RiotClientApp/wwwroot/",
+      "BasePath": "_content/RiotClientApp",
+      "RelativePath": "css/riot-style.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/riot-style.css"
+    },
+    {
+      "Identity": "/workspaces/ACTIVITY-8-02/RiotClientApp/wwwroot/images/Background.png",
+      "SourceId": "RiotClientApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/workspaces/ACTIVITY-8-02/RiotClientApp/wwwroot/",
+      "BasePath": "_content/RiotClientApp",
+      "RelativePath": "images/Background.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/images/Background.png"
+    }
+  ]
+}

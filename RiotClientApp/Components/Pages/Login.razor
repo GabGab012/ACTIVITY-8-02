@@ -1,0 +1,29 @@
+﻿@page "/login"
+<link href="css/riot-style.css" rel="stylesheet" />
+
+<div class="card">
+    <h2>Welcome Back</h2>
+    <p>Please log in to continue</p>
+
+    <input placeholder="Username" @bind="Username" />
+    <input placeholder="Password" type="password" @bind="Password" />
+
+    <button class="login-btn" @onclick="LoginUser">Login</button>
+
+    <a href="/signup">Don't have an account? Sign up</a>
+</div>
+
+@code {
+    private string Username { get; set; } = "";
+    private string Password { get; set; } = "";
+
+    [Inject] NavigationManager? Nav { get; set; }
+
+    void LoginUser()
+    {
+        if (Username == "admin" && Password == "1234")
+            Nav?.NavigateTo("/");
+        else
+            Console.WriteLine("Invalid credentials");
+    }
+}

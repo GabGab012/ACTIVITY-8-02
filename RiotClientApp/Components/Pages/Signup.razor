@@ -1,0 +1,36 @@
+@page "/signup"
+<link href="css/riot-style.css" rel="stylesheet" />
+
+<div class="card">
+    <h2>Create Your Account</h2>
+    <p>Join the fight and start playing today</p>
+
+    <input placeholder="Username" @bind="Username" />
+    <input placeholder="Password" type="password" @bind="Password" />
+    <input placeholder="Confirm Password" type="password" @bind="ConfirmPassword" />
+
+    <button class="signup-btn" @onclick="SignupUser">Sign Up</button>
+
+    <a href="/login">Already have an account? Log in</a>
+</div>
+
+@code {
+    private string Username { get; set; } = "";
+    private string Password { get; set; } = "";
+    private string ConfirmPassword { get; set; } = "";
+
+    [Inject] NavigationManager? Nav { get; set; }
+
+    void SignupUser()
+    {
+        if (Password == ConfirmPassword && !string.IsNullOrWhiteSpace(Username))
+        {
+            Console.WriteLine($"Account created for {Username}");
+            Nav?.NavigateTo("/login");
+        }
+        else
+        {
+            Console.WriteLine("Passwords do not match or username is empty.");
+        }
+    }
+}

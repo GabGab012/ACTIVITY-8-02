@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "/workspaces/ACTIVITY-8-02/RiotClientApp/wwwroot/css/riot-style.css",
+      "PackagePath": "staticwebassets/css/riot-style.css"
+    },
+    {
+      "Id": "/workspaces/ACTIVITY-8-02/RiotClientApp/wwwroot/images/Background.png",
+      "PackagePath": "staticwebassets/images/Background.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.RiotClientApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.RiotClientApp.props",
+      "PackagePath": "build\\RiotClientApp.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.RiotClientApp.props",
+      "PackagePath": "buildMultiTargeting\\RiotClientApp.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.RiotClientApp.props",
+      "PackagePath": "buildTransitive\\RiotClientApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
